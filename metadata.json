@@ -1,0 +1,8 @@
+{
+  "name": "پوشاک شیبا",
+  "description": "پوشاک شیبا | مجموعه فراهانی (pooshakshiba)؛ تولید و پخش عمده انواع پوشاک راحتی، روزمره و پارچه با بیش از ۳۰ سال سابقه فعالیت",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

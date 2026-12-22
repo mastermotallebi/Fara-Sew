@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f5f4ef"/>
+  <defs>
+    <linearGradient id="thermalTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35404d"/>
+      <stop offset="100%" stop-color="#222a33"/>
+    </linearGradient>
+    <linearGradient id="thermalPant" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a333d"/>
+      <stop offset="100%" stop-color="#1a2027"/>
+    </linearGradient>
+    <filter id="sh4" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1a1a18" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Long sleeve thermal crewneck top (Left) -->
+  <g filter="url(#sh4)" transform="translate(56, 114)">
+    <path d="M98,16 Q135,28 172,16 L236,36 L278,246 L234,256 L210,118 L212,334 L58,334 L60,118 L36,256 L-8,246 L34,36 Z" fill="url(#thermalTop)"/>
+    <path d="M98,16 Q135,54 172,16" fill="#ebe9e2"/>
+    <path d="M92,19 Q135,62 178,19" fill="none" stroke="#1d242c" stroke-width="6" stroke-linecap="round"/>
+    <!-- Subtle knit waffle horizontal texture -->
+    <path d="M62,96 L208,96 M62,126 L208,126 M62,156 L208,156 M62,186 L208,186 M62,216 L208,216 M62,246 L208,246 M62,276 L208,276" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>
+    <!-- Wrist cuffs & bottom rib -->
+    <rect x="-8" y="232" width="44" height="22" rx="5" fill="#1b222a" transform="rotate(12 14 243)"/>
+    <rect x="234" y="232" width="44" height="22" rx="5" fill="#1b222a" transform="rotate(-12 256 243)"/>
+    <rect x="58" y="314" width="154" height="20" rx="5" fill="#1b222a"/>
+  </g>
+
+  <!-- Matching thermal pants (Right) -->
+  <g filter="url(#sh4)" transform="translate(362, 114)">
+    <path d="M22,16 L160,16 L174,344 L112,344 L91,134 L70,344 L8,344 Z" fill="url(#thermalPant)"/>
+    <rect x="22" y="16" width="138" height="30" rx="7" fill="#171c22"/>
+    <path d="M22,46 L160,46" stroke="#d8d3c8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 4"/>
+    <rect x="8" y="324" width="62" height="20" rx="5" fill="#171c22"/>
+    <rect x="112" y="324" width="62" height="20" rx="5" fill="#171c22"/>
+  </g>
+</svg>

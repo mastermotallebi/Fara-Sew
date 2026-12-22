@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#f5f4ef"/>
+  <defs>
+    <filter id="sh3" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1a1a18" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="ribCharcoal" width="10" height="20" patternUnits="userSpaceOnUse">
+      <rect width="10" height="20" fill="#2c2e2c"/>
+      <rect x="0" width="4" height="20" fill="#3a3d3a"/>
+    </pattern>
+    <pattern id="ribSand" width="10" height="20" patternUnits="userSpaceOnUse">
+      <rect width="10" height="20" fill="#cfc6b4"/>
+      <rect x="0" width="4" height="20" fill="#dfd7c7"/>
+    </pattern>
+    <pattern id="ribNavy" width="10" height="20" patternUnits="userSpaceOnUse">
+      <rect width="10" height="20" fill="#253244"/>
+      <rect x="0" width="4" height="20" fill="#314157"/>
+    </pattern>
+    <pattern id="ribOlive" width="10" height="20" patternUnits="userSpaceOnUse">
+      <rect width="10" height="20" fill="#526456"/>
+      <rect x="0" width="4" height="20" fill="#637868"/>
+    </pattern>
+  </defs>
+
+  <!-- Four ribbed knit collar & cuff trim rolls -->
+  <g filter="url(#sh3)" transform="translate(80, 130)">
+    <!-- Roll 1: Charcoal -->
+    <rect x="0" y="70" width="104" height="290" rx="18" fill="url(#ribCharcoal)"/>
+    <ellipse cx="52" cy="70" rx="52" ry="22" fill="#464946"/>
+    <ellipse cx="52" cy="70" rx="22" ry="9" fill="#c9beaa"/>
+    <ellipse cx="52" cy="70" rx="10" ry="4" fill="#2c2e2c"/>
+
+    <!-- Roll 2: Sand -->
+    <rect x="114" y="42" width="104" height="318" rx="18" fill="url(#ribSand)"/>
+    <ellipse cx="166" cy="42" rx="52" ry="22" fill="#e6dfd0"/>
+    <ellipse cx="166" cy="42" rx="22" ry="9" fill="#b8ad98"/>
+    <ellipse cx="166" cy="42" rx="10" ry="4" fill="#70685b"/>
+
+    <!-- Roll 3: Sage Olive -->
+    <rect x="228" y="64" width="104" height="296" rx="18" fill="url(#ribOlive)"/>
+    <ellipse cx="280" cy="64" rx="52" ry="22" fill="#718776"/>
+    <ellipse cx="280" cy="64" rx="22" ry="9" fill="#d0c6b2"/>
+    <ellipse cx="280" cy="64" rx="10" ry="4" fill="#425145"/>
+
+    <!-- Roll 4: Navy -->
+    <rect x="342" y="92" width="104" height="268" rx="18" fill="url(#ribNavy)"/>
+    <ellipse cx="394" cy="92" rx="52" ry="22" fill="#3b4e68"/>
+    <ellipse cx="394" cy="92" rx="22" ry="9" fill="#c8beaa"/>
+    <ellipse cx="394" cy="92" rx="10" ry="4" fill="#1e2938"/>
+
+    <!-- Wooden display rail -->
+    <rect x="-24" y="346" width="494" height="18" rx="9" fill="#c3ad8d"/>
+  </g>
+</svg>
